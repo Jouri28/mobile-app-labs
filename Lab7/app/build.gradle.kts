@@ -1,0 +1,28 @@
+plugins {
+    id("com.android.application") version "9.3.2"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.2.10"
+}
+android {
+    namespace = "sa.edu.iau.cshj.lab07"
+    compileSdk {
+        version = release(37)
+    }
+
+    defaultConfig {
+        applicationId = "sa.edu.iau.cshj.lab07"
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+    }
+
+    buildFeatures {
+        compose = true
+    }
+}
+
+dependencies {
+    implementation(platform("androidx.compose:compose-bom:2026.02.01"))
+    implementation("androidx.activity:activity-compose:1.8.0")
+    implementation("androidx.compose.material3:material3")
+}
