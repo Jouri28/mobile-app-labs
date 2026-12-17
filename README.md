@@ -1,6 +1,8 @@
 # mobile-app-labs
 Mobile Application Programming - Labs
 
+[AI Use Log](AI_USE_LOG.md)
+
 ## Lab index
 
 The dates below are the dates on the linked GitHub commits (Riyadh time). Files brought over from the separate `lab4` repository were consolidated later. The original repository is linked for reference.
